@@ -14,6 +14,7 @@
 <a href="https://github.com/muhammad-fiaz/adapters/actions/workflows/release.yml"><img src="https://github.com/muhammad-fiaz/adapters/actions/workflows/release.yml/badge.svg" alt="Release"></a>
 <a href="https://github.com/muhammad-fiaz/adapters/releases/latest"><img src="https://img.shields.io/github/v/release/muhammad-fiaz/adapters?label=Latest%20Release&style=flat-square" alt="Latest Release"></a>
 <a href="https://hits.sh/muhammad-fiaz/adapters/"><img src="https://hits.sh/muhammad-fiaz/adapters.svg?label=Visitors&extraCount=0&color=green" alt="Repo Visitors"></a>
+<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 <p><em>A fast, high-performance structured schema validation, serialization, and transformation library for Rust.</em></p>
 
@@ -21,7 +22,6 @@
 <a href="https://muhammad-fiaz.github.io/adapters/api">API Reference</a> |
 <a href="https://muhammad-fiaz.github.io/adapters/getting-started">Quick Start</a> |
 <a href="CONTRIBUTING.md">Contributing</a></b>
-<a href="https://github.com/sponsors/muhammad-fiaz"><img src="https://img.shields.io/badge/GitHub%20Sponsors-Sponsor-181717?logo=github" alt="GitHub Sponsors"></a>
 
 </div>
 
