@@ -7,6 +7,7 @@ title = "Adapters"
 description = "High-performance, schema-driven data validation, serialization, deserialization, and structural transformation library for Rust."
 
 [output.html]
+site-url = "https://muhammad-fiaz.github.io/adapters/"
 git-repository-url = "https://github.com/muhammad-fiaz/adapters"
 edit-url-template = "https://github.com/muhammad-fiaz/adapters/edit/main/docs/{path}"
 preferred-dark-theme = "navy"

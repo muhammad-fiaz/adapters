@@ -36,5 +36,5 @@ Adapters is maintained by **[Muhammad Fiaz](https://muhammadfiaz.com)**.
 
 - **GitHub Profile**: [@muhammad-fiaz](https://github.com/muhammad-fiaz)
 - **Official Website**: [muhammadfiaz.com](https://muhammadfiaz.com)
-- **Support & Sponsor**: [pay.muhammadfiaz.com](https://pay.muhammadfiaz.com) or via [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz)
+- **Support & Sponsor**: [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz) or via [GitHub Sponsors](https://github.com/sponsors/muhammad-fiaz)
 
